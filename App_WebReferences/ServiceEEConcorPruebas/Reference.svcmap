@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="e921668e-8b68-44c6-bf8d-9d38135897de" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="https://concor.nadglobal.com/ExpedienteElectronicoWCFTest/ServiceEEConcor.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="ServiceEEConcor.xsd" MetadataType="Schema" ID="46988c2c-772c-4588-83a4-6b80e6bf525a" SourceId="1" SourceUrl="https://concor.nadglobal.com/ExpedienteElectronicoWCFTest/ServiceEEConcor.svc?xsd=xsd1" />
+    <MetadataFile FileName="ServiceEEConcor1.xsd" MetadataType="Schema" ID="4f8fb01c-1161-427a-bec4-89be74c009b6" SourceId="1" SourceUrl="https://concor.nadglobal.com/ExpedienteElectronicoWCFTest/ServiceEEConcor.svc?xsd=xsd2" />
+    <MetadataFile FileName="ServiceEEConcor2.xsd" MetadataType="Schema" ID="82319ab3-56f9-4782-b911-b5ed88d2d6c7" SourceId="1" SourceUrl="https://concor.nadglobal.com/ExpedienteElectronicoWCFTest/ServiceEEConcor.svc?xsd=xsd3" />
+    <MetadataFile FileName="ServiceEEConcor.disco" MetadataType="Disco" ID="54019a80-9b2d-4ad0-b781-07eef1b708f0" SourceId="1" SourceUrl="https://concor.nadglobal.com/ExpedienteElectronicoWCFTest/ServiceEEConcor.svc?disco" />
+    <MetadataFile FileName="ServiceEEConcor.wsdl" MetadataType="Wsdl" ID="cc8e3547-6f0d-44e3-9871-0ecb69701848" SourceId="1" SourceUrl="https://concor.nadglobal.com/ExpedienteElectronicoWCFTest/ServiceEEConcor.svc?wsdl" />
+    <MetadataFile FileName="ServiceEEConcor3.xsd" MetadataType="Schema" ID="920fe9d9-49f1-4eae-9217-ef99a2665b21" SourceId="1" SourceUrl="https://concor.nadglobal.com/ExpedienteElectronicoWCFTest/ServiceEEConcor.svc?xsd=xsd0" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

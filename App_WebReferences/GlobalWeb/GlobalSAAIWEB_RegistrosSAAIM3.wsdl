@@ -1,0 +1,2324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="https://www.globalsaai.net" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="https://www.globalsaai.net" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="https://www.globalsaai.net">
+      <s:element name="Registros501">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros501Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros501Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfCWSRegistrosPublicos">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="CWSRegistrosPublicos" nillable="true" type="tns:CWSRegistrosPublicos" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="CWSRegistrosPublicos">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_1" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_2" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_3" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_4" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_5" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_6" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_7" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_8" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_9" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_10" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_11" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_12" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_13" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_14" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_15" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_16" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_17" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_18" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_19" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_20" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_21" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_22" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_23" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_24" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_25" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_26" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_27" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_28" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_29" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_30" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_49" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_50" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_51" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_52" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_53" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_54" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CAMPO_55" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="Registros506">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FechaInicial" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FechaFinal" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros506Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros506Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros507">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros507Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros507Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros510">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros510Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros510Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros551">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros551Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros551Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros552">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros552Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros552Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros503">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros503Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros503Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros504">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros504Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros504Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros505">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros505Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros505Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros511">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros511Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros511Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros701">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros701Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros701Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros502">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros502Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros502Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros501Pagados">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FechaInicial" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FechaFinal" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="RFCCliente" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros501PagadosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros501PagadosResult" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros900">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros900Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros900Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros556">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros556Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros556Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros557">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros557Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros557Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros554">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros554Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros554Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registro351">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registro351Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registro351Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros702">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros702Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros702Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PedimentosAbiertos">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FechaInicial" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FechaFinal" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Status" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PedimentosAbiertosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PedimentosAbiertosResult" type="tns:ArrayOfPedimentosAbiertos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfPedimentosAbiertos">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="PedimentosAbiertos" nillable="true" type="tns:PedimentosAbiertos" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="PedimentosAbiertos">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveAduanaDespacho" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CvePedimento" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveRegimen" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Operacion" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FirmaValidacion" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Capturista" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FechaApertura" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Status" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Nombre" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RFCCliente" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FirmaBanco" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FirmaConsolidado" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="RegistrosDetalleFactura">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pasword" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RegistrosDetalleFacturaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="RegistrosDetalleFacturaResult" type="tns:ArrayOfCWSRegistrosPublicosDetalleFactura" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfCWSRegistrosPublicosDetalleFactura">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="CWSRegistrosPublicosDetalleFactura" nillable="true" type="tns:CWSRegistrosPublicosDetalleFactura" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="CWSRegistrosPublicosDetalleFactura">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveAduanaDespacho" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NumeroFactura" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="SubdivisionFactura" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="Proveedor" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="FechaFactura" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveMonedaFactura" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="CantidadComercialTotal" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="CantidadTarifaTotal" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="ImporteTotal" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="Remesa" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="COVE" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="TotalPesoBruto" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="NumeroParte" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="NumeroPartida" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DescripcionFactura" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DescripcionArancelaria" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="PrecioUnitario" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="CantidadComercial" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveUnidadComercial" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Importe" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="FraccionArancelaria" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="CantidadTarifa" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="CvePaisOD" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="SecuenciaFraccion" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="PesoNumeroParte" type="s:decimal" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="PedimentosAbiertosPagados">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FechaIni" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FechaFin" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="RFCCliente" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PedimentosAbiertosPagadosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PedimentosAbiertosPagadosResult" type="tns:ArrayOfCWSRegistrosPublicosPedimentos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfCWSRegistrosPublicosPedimentos">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="CWSRegistrosPublicosPedimentos" nillable="true" type="tns:CWSRegistrosPublicosPedimentos" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="CWSRegistrosPublicosPedimentos">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveAduanaDespacho" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Operacion" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CvePedimento" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="TipoPedimento" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="FechaPago" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="NombreCliente" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RFCCliente" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FirmaValidacion" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FirmaBanco" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="Registros516">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CveAduana" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Registros516Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Registros516Result" type="tns:ArrayOfCWSRegistrosPublicos" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SOP_ConsultaClientes">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SOP_ConsultaClientesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SOP_ConsultaClientesResult" type="tns:CWSSOP_ClientesEntity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="CWSSOP_ClientesEntity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Datos" type="tns:ArrayOfCWSSOP_Clientes" />
+          <s:element minOccurs="0" maxOccurs="1" name="Datos2">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfCWSSOP_Clientes">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="cWSSOP_Clientes" nillable="true" type="tns:cWSSOP_Clientes" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOP_Clientes">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="idCliente" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="cveCliente" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="rfcCliente" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="nombreCliente" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SOP_ConsultaClientesProveedores">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="idCliente" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SOP_ConsultaClientesProveedoresResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SOP_ConsultaClientesProveedoresResult" type="tns:CWSOP_ClientesProveedores_Entity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="CWSOP_ClientesProveedores_Entity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Datos" type="tns:ArrayOfCWSSOP_ClientesProveedores" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfCWSSOP_ClientesProveedores">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="cWSSOP_ClientesProveedores" nillable="true" type="tns:cWSSOP_ClientesProveedores" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOP_ClientesProveedores">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="idCliente" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="cveCliente" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cveProveedor" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="rfcTaxNumber" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="nombreProveedor" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SOP_ConsultaReferenciaPedimento">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="cveAduanaDespacho" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SOP_ConsultaReferenciaPedimentoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SOP_ConsultaReferenciaPedimentoResult" type="tns:CWSOP_ReferenciaPedimento_Entity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="CWSOP_ReferenciaPedimento_Entity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Datos" type="tns:ArrayOfCWSSOP_ReferenciaPedimento" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfCWSSOP_ReferenciaPedimento">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="cWSSOP_ReferenciaPedimento" nillable="true" type="tns:cWSSOP_ReferenciaPedimento" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOP_ReferenciaPedimento">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="referencia" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="esPedimentoConsolidado" type="s:boolean" />
+          <s:element minOccurs="0" maxOccurs="1" name="tipoOperacion" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cveAduanaDespacho" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="patente" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pedimento" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cvePedimento" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cveRegimen" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FirmaValidacion" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FirmaConsolidado" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Marcas" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SOP_ConsultaNumeroParteClasificado">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="idCliente" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="numeroParte" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SOP_ConsultaNumeroParteClasificadoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SOP_ConsultaNumeroParteClasificadoResult" type="tns:CWSOP_NumeroParteClasificado_Entity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="CWSOP_NumeroParteClasificado_Entity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Datos" type="tns:ArrayOfCWSSOP_NumeroParteClasificado" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfCWSSOP_NumeroParteClasificado">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="cWSSOP_NumeroParteClasificado" nillable="true" type="tns:cWSSOP_NumeroParteClasificado" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOP_NumeroParteClasificado">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="IdCliente" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="cveCliente" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cveProveedor" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="nombreProveedor" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="numeroParte" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="descripcionArancelaria" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="descripcionFactura" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cveUMC" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cveUMT" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="paisOD" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="fraccion" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pesoMercancia" type="s:double" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SOP_ConsultaTipoDeCambio">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fechaIni" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fechaFin" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SOP_ConsultaTipoDeCambioResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SOP_ConsultaTipoDeCambioResult" type="tns:CWSOP_TipoCambio_Entity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="CWSOP_TipoCambio_Entity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Datos" type="tns:ArrayOfCWSSOP_TipoCambio" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfCWSSOP_TipoCambio">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="cWSSOP_TipoCambio" nillable="true" type="tns:cWSSOP_TipoCambio" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOP_TipoCambio">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Fecha" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="TipoCambio" type="s:decimal" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SOP_ConsultaNumeroPartePendienteClasificar">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="cveAduanaDespacho" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pedimento" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="guiaMaster" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="guiaHouse" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SOP_ConsultaNumeroPartePendienteClasificarResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SOP_ConsultaNumeroPartePendienteClasificarResult" type="tns:CWSOP_NumeroPartePendienteClasificar_Entity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="CWSOP_NumeroPartePendienteClasificar_Entity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Datos" type="tns:ArrayOfCWSSOP_NumeroPartePendienteClasificar" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfCWSSOP_NumeroPartePendienteClasificar">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="cWSSOP_NumeroPartePendienteClasificar" nillable="true" type="tns:cWSSOP_NumeroPartePendienteClasificar" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOP_NumeroPartePendienteClasificar">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveAduanaDespacho" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Referencia" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NumeroFactura" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="SubdivisionFactura" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="GuiaMaster" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="GuiaHouse" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="NumeroPartida" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="NumeroParte" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DescripcionArancelaria" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DescripcionFactura" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DescripcionCOVE" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FraccionArancelaria" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CvePaisOD" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveUnidadComercial" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SOP_ConsultaFacturasGuias">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="cveAduanaDespacho" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pedimento" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="GuiaMaster" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="GuiaHouse" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SOP_ConsultaFacturasGuiasResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SOP_ConsultaFacturasGuiasResult" type="tns:CWSOP_FacturaGuia_Entity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="CWSOP_FacturaGuia_Entity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Pedimento" type="tns:cWSSOP_Pedimento" />
+          <s:element minOccurs="0" maxOccurs="1" name="DatosGuias" type="tns:cWSSOPGuias" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOP_Pedimento">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Referencia" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveAduanaDespacho" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Operacion" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CvePedimento" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveRegimen" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NombreCliente" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RFCCliente" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cvePrevalidador" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOPGuias">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="GuiaMaster" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="GuiaHouse" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Facturas" type="tns:ArrayOfCWSSOPGuiasFacturas" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfCWSSOPGuiasFacturas">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="cWSSOPGuiasFacturas" nillable="true" type="tns:cWSSOPGuiasFacturas" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOPGuiasFacturas">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="IDFactura" type="s:unsignedLong" />
+          <s:element minOccurs="0" maxOccurs="1" name="NumeroFactura" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="SubdivisionFactura" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="FechaFactura" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="ImporteTotal" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveMonedaFactura" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveProveedor" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Nombres" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RFCTaxNumber" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Calle" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NumeroExterior" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NumeroInterior" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CodigoPostal" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Ciudad" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CvePais" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveEntidad" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveIncoterm" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Detalle" type="tns:ArrayOfCWSSOPGuiasFacturasDetalle" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfCWSSOPGuiasFacturasDetalle">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="cWSSOPGuiasFacturasDetalle" nillable="true" type="tns:cWSSOPGuiasFacturasDetalle" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOPGuiasFacturasDetalle">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="IDFactura" type="s:unsignedLong" />
+          <s:element minOccurs="1" maxOccurs="1" name="NumeroPartida" type="s:unsignedShort" />
+          <s:element minOccurs="0" maxOccurs="1" name="NumeroParte" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CvePaisOD" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="PrecioUnitario" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="CantidadComercial" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveUnidadComercial" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="CantidadTarifa" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="FraccionArancelaria" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DescripcionCOVE" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DescripcionFactura" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DescripcionArancelaria" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Peso" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="Series" type="tns:ArrayOfCWSSOPGuiasFacturasDetalleSeries" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfCWSSOPGuiasFacturasDetalleSeries">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="cWSSOPGuiasFacturasDetalleSeries" nillable="true" type="tns:cWSSOPGuiasFacturasDetalleSeries" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOPGuiasFacturasDetalleSeries">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="IDFactura" type="s:unsignedLong" />
+          <s:element minOccurs="1" maxOccurs="1" name="NumeroPartida" type="s:unsignedShort" />
+          <s:element minOccurs="0" maxOccurs="1" name="Serie" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Marca" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="modelo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SubModelo" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SOP_ConsultaRemesas">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="cveAduanaDespacho" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pedimento" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="GuiaMaster" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="GuiaHouse" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="Remesa" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SOP_ConsultaRemesasResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SOP_ConsultaRemesasResult" type="tns:CWSOP_RemesaGuia_Entity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="CWSOP_RemesaGuia_Entity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DatosPedimento" type="tns:ArrayOfCWSSOP_Pedimento" />
+          <s:element minOccurs="0" maxOccurs="1" name="DatosRemesa" type="tns:cWSSOPremesas" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfCWSSOP_Pedimento">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="cWSSOP_Pedimento" nillable="true" type="tns:cWSSOP_Pedimento" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOPremesas">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="Idremesa" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="Remesa" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="Cverecinto" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Pesoremesa" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="Marcasremesa" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Facturas" type="tns:ArrayOfCWSSOPGuiasFacturas" />
+          <s:element minOccurs="0" maxOccurs="1" name="Datosguia" type="tns:ArrayOfCWSRemesasGuias" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfCWSRemesasGuias">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="cWSRemesasGuias" nillable="true" type="tns:cWSRemesasGuias" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSRemesasGuias">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="Idfactura" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="Guia" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveTipoGuia" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SOP_ConsultaEquivalenciaMoneda">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strFecha" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strCveMoneda" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SOP_ConsultaEquivalenciaMonedaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SOP_ConsultaEquivalenciaMonedaResult" type="tns:CWSOP_EquivalenciaMoneda_Entity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="CWSOP_EquivalenciaMoneda_Entity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="FactorME" type="tns:cWSSOP_EquivalenciaMoneda" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOP_EquivalenciaMoneda">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Pais" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveMoneda" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Moneda" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="FechaInicial" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="FechaFinal" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="Valor" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="Vigente" type="s:boolean" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SOP_ConsultaEDocument">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="cveAduanaDespacho" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pedimento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SOP_ConsultaEDocumentResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SOP_ConsultaEDocumentResult" type="tns:CWSOP_Edocument_Entity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="CWSOP_Edocument_Entity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DatosEDocument" type="tns:ArrayOfCWSSOP_Edocument" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfCWSSOP_Edocument">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="cWSSOP_Edocument" nillable="true" type="tns:cWSSOP_Edocument" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOP_Edocument">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="NumeroOperacion" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EDocument" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NumeroTramite" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Estatus" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SOP_ConsultaFacturasGuiasExiste">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="cveAduanaDespacho" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pedimento" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strguia" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SOP_ConsultaFacturasGuiasExisteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SOP_ConsultaFacturasGuiasExisteResult" type="tns:CWSOP_FacturaGuiaExiste_Entity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="CWSOP_FacturaGuiaExiste_Entity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DatosFacturasguias" type="tns:ArrayOfCWSSOP_Facturas" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfCWSSOP_Facturas">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="cWSSOP_Facturas" nillable="true" type="tns:cWSSOP_Facturas" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOP_Facturas">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="IDFactura" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="NumeroFactura" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="FechaFactura" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="SubdivisionFactura" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="ImporteTotal" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveMonedaFactura" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Guia" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveTipoGuia" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveProveedor" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Nombres" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RFCTaxNumber" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Calle" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NumeroExterior" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NumeroInterior" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CodigoPostal" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Ciudad" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CvePais" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveEntidad" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="NumeroRemesa" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="RecintoFiscal" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cveIncoterm" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Bultos" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Peso" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="Cantidadcomercial" type="s:decimal" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SOP_ConsultaFacturas_bam">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="Idcliente" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="patente" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="cveAduanaDespacho" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="GuiaMaster" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="GuiaHouse" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SOP_ConsultaFacturas_bamResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SOP_ConsultaFacturas_bamResult" type="tns:CWSOP_FacturaGuiaBAM_Entity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="CWSOP_FacturaGuiaBAM_Entity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Pedimento" type="tns:cWSSOP_Pedimento" />
+          <s:element minOccurs="0" maxOccurs="1" name="DatosGuias" type="tns:cWSSOPGuiasBAM" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOPGuiasBAM">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="GuiaMaster" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="GuiaHouse" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Facturas" type="tns:ArrayOfCWSSOPGuiasFacturasBAM" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfCWSSOPGuiasFacturasBAM">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="cWSSOPGuiasFacturasBAM" nillable="true" type="tns:cWSSOPGuiasFacturasBAM" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOPGuiasFacturasBAM">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="IDFactura" type="s:unsignedLong" />
+          <s:element minOccurs="0" maxOccurs="1" name="NumeroFactura" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FechaFactura" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="ImporteTotal" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveMonedaFactura" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveProveedor" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Nombres" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RFCTaxNumber" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Calle" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NumeroExterior" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NumeroInterior" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CodigoPostal" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Ciudad" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CvePais" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveEntidad" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveIncoterm" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Bultos" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Peso" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="Cantidadcomercial" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="Patente" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveAduanaDespacho" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Pedimento" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="IDProvLogistico" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="Detalle" type="tns:ArrayOfCWSSOPGuiasFacturasDetalleBAM" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfCWSSOPGuiasFacturasDetalleBAM">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="cWSSOPGuiasFacturasDetalleBAM" nillable="true" type="tns:cWSSOPGuiasFacturasDetalleBAM" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOPGuiasFacturasDetalleBAM">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="IDFactura" type="s:unsignedLong" />
+          <s:element minOccurs="1" maxOccurs="1" name="NumeroPartida" type="s:unsignedShort" />
+          <s:element minOccurs="0" maxOccurs="1" name="NumeroParte" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CvePaisOD" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="PrecioUnitario" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="CantidadComercial" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveUnidadComercial" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="CantidadTarifa" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="FraccionArancelaria" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DescripcionCOVE" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DescripcionFactura" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DescripcionArancelaria" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Peso" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="Importe" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="cveRegimenMP" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Planta" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Puerta" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SOP_ActualizaFacturasPedimento">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Idfactura" type="s:long" />
+            <s:element minOccurs="0" maxOccurs="1" name="_Pedimento" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="_Referencia" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="_Identificador" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="_CveProveedorLogistico" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SOP_ActualizaFacturasPedimentoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SOP_ActualizaFacturasPedimentoResult" type="tns:CWSOP_FacturasPedimento_Entity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="CWSOP_FacturasPedimento_Entity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseMessage" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SOP_ConsultaProveedoresLogistico">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SOP_ConsultaProveedoresLogisticoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SOP_ConsultaProveedoresLogisticoResult" type="tns:cWSSOP_ProveedorLogistico_Entity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="cWSSOP_ProveedorLogistico_Entity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResponseMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Datos" type="tns:ArrayOfCWSSOP_ProveedorLogistico" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfCWSSOP_ProveedorLogistico">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="cWSSOP_ProveedorLogistico" nillable="true" type="tns:cWSSOP_ProveedorLogistico" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="cWSSOP_ProveedorLogistico">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="IDProveedor" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="CveProveedor" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Nombre" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Estatus" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="Registros501SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros501" />
+  </wsdl:message>
+  <wsdl:message name="Registros501SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros501Response" />
+  </wsdl:message>
+  <wsdl:message name="Registros506SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros506" />
+  </wsdl:message>
+  <wsdl:message name="Registros506SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros506Response" />
+  </wsdl:message>
+  <wsdl:message name="Registros507SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros507" />
+  </wsdl:message>
+  <wsdl:message name="Registros507SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros507Response" />
+  </wsdl:message>
+  <wsdl:message name="Registros510SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros510" />
+  </wsdl:message>
+  <wsdl:message name="Registros510SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros510Response" />
+  </wsdl:message>
+  <wsdl:message name="Registros551SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros551" />
+  </wsdl:message>
+  <wsdl:message name="Registros551SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros551Response" />
+  </wsdl:message>
+  <wsdl:message name="Registros552SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros552" />
+  </wsdl:message>
+  <wsdl:message name="Registros552SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros552Response" />
+  </wsdl:message>
+  <wsdl:message name="Registros503SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros503" />
+  </wsdl:message>
+  <wsdl:message name="Registros503SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros503Response" />
+  </wsdl:message>
+  <wsdl:message name="Registros504SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros504" />
+  </wsdl:message>
+  <wsdl:message name="Registros504SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros504Response" />
+  </wsdl:message>
+  <wsdl:message name="Registros505SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros505" />
+  </wsdl:message>
+  <wsdl:message name="Registros505SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros505Response" />
+  </wsdl:message>
+  <wsdl:message name="Registros511SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros511" />
+  </wsdl:message>
+  <wsdl:message name="Registros511SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros511Response" />
+  </wsdl:message>
+  <wsdl:message name="Registros701SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros701" />
+  </wsdl:message>
+  <wsdl:message name="Registros701SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros701Response" />
+  </wsdl:message>
+  <wsdl:message name="Registros502SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros502" />
+  </wsdl:message>
+  <wsdl:message name="Registros502SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros502Response" />
+  </wsdl:message>
+  <wsdl:message name="Registros501PagadosSoapIn">
+    <wsdl:part name="parameters" element="tns:Registros501Pagados" />
+  </wsdl:message>
+  <wsdl:message name="Registros501PagadosSoapOut">
+    <wsdl:part name="parameters" element="tns:Registros501PagadosResponse" />
+  </wsdl:message>
+  <wsdl:message name="Registros900SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros900" />
+  </wsdl:message>
+  <wsdl:message name="Registros900SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros900Response" />
+  </wsdl:message>
+  <wsdl:message name="Registros556SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros556" />
+  </wsdl:message>
+  <wsdl:message name="Registros556SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros556Response" />
+  </wsdl:message>
+  <wsdl:message name="Registros557SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros557" />
+  </wsdl:message>
+  <wsdl:message name="Registros557SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros557Response" />
+  </wsdl:message>
+  <wsdl:message name="Registros554SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros554" />
+  </wsdl:message>
+  <wsdl:message name="Registros554SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros554Response" />
+  </wsdl:message>
+  <wsdl:message name="Registro351SoapIn">
+    <wsdl:part name="parameters" element="tns:Registro351" />
+  </wsdl:message>
+  <wsdl:message name="Registro351SoapOut">
+    <wsdl:part name="parameters" element="tns:Registro351Response" />
+  </wsdl:message>
+  <wsdl:message name="Registros702SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros702" />
+  </wsdl:message>
+  <wsdl:message name="Registros702SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros702Response" />
+  </wsdl:message>
+  <wsdl:message name="PedimentosAbiertosSoapIn">
+    <wsdl:part name="parameters" element="tns:PedimentosAbiertos" />
+  </wsdl:message>
+  <wsdl:message name="PedimentosAbiertosSoapOut">
+    <wsdl:part name="parameters" element="tns:PedimentosAbiertosResponse" />
+  </wsdl:message>
+  <wsdl:message name="RegistrosDetalleFacturaSoapIn">
+    <wsdl:part name="parameters" element="tns:RegistrosDetalleFactura" />
+  </wsdl:message>
+  <wsdl:message name="RegistrosDetalleFacturaSoapOut">
+    <wsdl:part name="parameters" element="tns:RegistrosDetalleFacturaResponse" />
+  </wsdl:message>
+  <wsdl:message name="PedimentosAbiertosPagadosSoapIn">
+    <wsdl:part name="parameters" element="tns:PedimentosAbiertosPagados" />
+  </wsdl:message>
+  <wsdl:message name="PedimentosAbiertosPagadosSoapOut">
+    <wsdl:part name="parameters" element="tns:PedimentosAbiertosPagadosResponse" />
+  </wsdl:message>
+  <wsdl:message name="Registros516SoapIn">
+    <wsdl:part name="parameters" element="tns:Registros516" />
+  </wsdl:message>
+  <wsdl:message name="Registros516SoapOut">
+    <wsdl:part name="parameters" element="tns:Registros516Response" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaClientesSoapIn">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaClientes" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaClientesSoapOut">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaClientesResponse" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaClientesProveedoresSoapIn">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaClientesProveedores" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaClientesProveedoresSoapOut">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaClientesProveedoresResponse" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaReferenciaPedimentoSoapIn">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaReferenciaPedimento" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaReferenciaPedimentoSoapOut">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaReferenciaPedimentoResponse" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaNumeroParteClasificadoSoapIn">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaNumeroParteClasificado" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaNumeroParteClasificadoSoapOut">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaNumeroParteClasificadoResponse" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaTipoDeCambioSoapIn">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaTipoDeCambio" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaTipoDeCambioSoapOut">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaTipoDeCambioResponse" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaNumeroPartePendienteClasificarSoapIn">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaNumeroPartePendienteClasificar" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaNumeroPartePendienteClasificarSoapOut">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaNumeroPartePendienteClasificarResponse" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaFacturasGuiasSoapIn">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaFacturasGuias" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaFacturasGuiasSoapOut">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaFacturasGuiasResponse" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaRemesasSoapIn">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaRemesas" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaRemesasSoapOut">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaRemesasResponse" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaEquivalenciaMonedaSoapIn">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaEquivalenciaMoneda" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaEquivalenciaMonedaSoapOut">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaEquivalenciaMonedaResponse" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaEDocumentSoapIn">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaEDocument" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaEDocumentSoapOut">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaEDocumentResponse" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaFacturasGuiasExisteSoapIn">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaFacturasGuiasExiste" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaFacturasGuiasExisteSoapOut">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaFacturasGuiasExisteResponse" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaFacturas_bamSoapIn">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaFacturas_bam" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaFacturas_bamSoapOut">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaFacturas_bamResponse" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ActualizaFacturasPedimentoSoapIn">
+    <wsdl:part name="parameters" element="tns:SOP_ActualizaFacturasPedimento" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ActualizaFacturasPedimentoSoapOut">
+    <wsdl:part name="parameters" element="tns:SOP_ActualizaFacturasPedimentoResponse" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaProveedoresLogisticoSoapIn">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaProveedoresLogistico" />
+  </wsdl:message>
+  <wsdl:message name="SOP_ConsultaProveedoresLogisticoSoapOut">
+    <wsdl:part name="parameters" element="tns:SOP_ConsultaProveedoresLogisticoResponse" />
+  </wsdl:message>
+  <wsdl:portType name="GlobalSAAIWEB_RegistrosSAAIM3Soap">
+    <wsdl:operation name="Registros501">
+      <wsdl:input message="tns:Registros501SoapIn" />
+      <wsdl:output message="tns:Registros501SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros506">
+      <wsdl:input message="tns:Registros506SoapIn" />
+      <wsdl:output message="tns:Registros506SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros507">
+      <wsdl:input message="tns:Registros507SoapIn" />
+      <wsdl:output message="tns:Registros507SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros510">
+      <wsdl:input message="tns:Registros510SoapIn" />
+      <wsdl:output message="tns:Registros510SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros551">
+      <wsdl:input message="tns:Registros551SoapIn" />
+      <wsdl:output message="tns:Registros551SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros552">
+      <wsdl:input message="tns:Registros552SoapIn" />
+      <wsdl:output message="tns:Registros552SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros503">
+      <wsdl:input message="tns:Registros503SoapIn" />
+      <wsdl:output message="tns:Registros503SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros504">
+      <wsdl:input message="tns:Registros504SoapIn" />
+      <wsdl:output message="tns:Registros504SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros505">
+      <wsdl:input message="tns:Registros505SoapIn" />
+      <wsdl:output message="tns:Registros505SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros511">
+      <wsdl:input message="tns:Registros511SoapIn" />
+      <wsdl:output message="tns:Registros511SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros701">
+      <wsdl:input message="tns:Registros701SoapIn" />
+      <wsdl:output message="tns:Registros701SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros502">
+      <wsdl:input message="tns:Registros502SoapIn" />
+      <wsdl:output message="tns:Registros502SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros501Pagados">
+      <wsdl:input message="tns:Registros501PagadosSoapIn" />
+      <wsdl:output message="tns:Registros501PagadosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros900">
+      <wsdl:input message="tns:Registros900SoapIn" />
+      <wsdl:output message="tns:Registros900SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros556">
+      <wsdl:input message="tns:Registros556SoapIn" />
+      <wsdl:output message="tns:Registros556SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros557">
+      <wsdl:input message="tns:Registros557SoapIn" />
+      <wsdl:output message="tns:Registros557SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros554">
+      <wsdl:input message="tns:Registros554SoapIn" />
+      <wsdl:output message="tns:Registros554SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registro351">
+      <wsdl:input message="tns:Registro351SoapIn" />
+      <wsdl:output message="tns:Registro351SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros702">
+      <wsdl:input message="tns:Registros702SoapIn" />
+      <wsdl:output message="tns:Registros702SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PedimentosAbiertos">
+      <wsdl:input message="tns:PedimentosAbiertosSoapIn" />
+      <wsdl:output message="tns:PedimentosAbiertosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RegistrosDetalleFactura">
+      <wsdl:input message="tns:RegistrosDetalleFacturaSoapIn" />
+      <wsdl:output message="tns:RegistrosDetalleFacturaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PedimentosAbiertosPagados">
+      <wsdl:input message="tns:PedimentosAbiertosPagadosSoapIn" />
+      <wsdl:output message="tns:PedimentosAbiertosPagadosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Registros516">
+      <wsdl:input message="tns:Registros516SoapIn" />
+      <wsdl:output message="tns:Registros516SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaClientes">
+      <wsdl:input message="tns:SOP_ConsultaClientesSoapIn" />
+      <wsdl:output message="tns:SOP_ConsultaClientesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaClientesProveedores">
+      <wsdl:input message="tns:SOP_ConsultaClientesProveedoresSoapIn" />
+      <wsdl:output message="tns:SOP_ConsultaClientesProveedoresSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaReferenciaPedimento">
+      <wsdl:input message="tns:SOP_ConsultaReferenciaPedimentoSoapIn" />
+      <wsdl:output message="tns:SOP_ConsultaReferenciaPedimentoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaNumeroParteClasificado">
+      <wsdl:input message="tns:SOP_ConsultaNumeroParteClasificadoSoapIn" />
+      <wsdl:output message="tns:SOP_ConsultaNumeroParteClasificadoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaTipoDeCambio">
+      <wsdl:input message="tns:SOP_ConsultaTipoDeCambioSoapIn" />
+      <wsdl:output message="tns:SOP_ConsultaTipoDeCambioSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaNumeroPartePendienteClasificar">
+      <wsdl:input message="tns:SOP_ConsultaNumeroPartePendienteClasificarSoapIn" />
+      <wsdl:output message="tns:SOP_ConsultaNumeroPartePendienteClasificarSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaFacturasGuias">
+      <wsdl:input message="tns:SOP_ConsultaFacturasGuiasSoapIn" />
+      <wsdl:output message="tns:SOP_ConsultaFacturasGuiasSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaRemesas">
+      <wsdl:input message="tns:SOP_ConsultaRemesasSoapIn" />
+      <wsdl:output message="tns:SOP_ConsultaRemesasSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaEquivalenciaMoneda">
+      <wsdl:input message="tns:SOP_ConsultaEquivalenciaMonedaSoapIn" />
+      <wsdl:output message="tns:SOP_ConsultaEquivalenciaMonedaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaEDocument">
+      <wsdl:input message="tns:SOP_ConsultaEDocumentSoapIn" />
+      <wsdl:output message="tns:SOP_ConsultaEDocumentSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaFacturasGuiasExiste">
+      <wsdl:input message="tns:SOP_ConsultaFacturasGuiasExisteSoapIn" />
+      <wsdl:output message="tns:SOP_ConsultaFacturasGuiasExisteSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaFacturas_bam">
+      <wsdl:input message="tns:SOP_ConsultaFacturas_bamSoapIn" />
+      <wsdl:output message="tns:SOP_ConsultaFacturas_bamSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ActualizaFacturasPedimento">
+      <wsdl:input message="tns:SOP_ActualizaFacturasPedimentoSoapIn" />
+      <wsdl:output message="tns:SOP_ActualizaFacturasPedimentoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaProveedoresLogistico">
+      <wsdl:input message="tns:SOP_ConsultaProveedoresLogisticoSoapIn" />
+      <wsdl:output message="tns:SOP_ConsultaProveedoresLogisticoSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="GlobalSAAIWEB_RegistrosSAAIM3Soap" type="tns:GlobalSAAIWEB_RegistrosSAAIM3Soap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="Registros501">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros501" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros506">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros506" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros507">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros507" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros510">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros510" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros551">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros551" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros552">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros552" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros503">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros503" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros504">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros504" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros505">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros505" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros511">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros511" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros701">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros701" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros502">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros502" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros501Pagados">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros501Pagados" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros900">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros900" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros556">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros556" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros557">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros557" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros554">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros554" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registro351">
+      <soap:operation soapAction="https://www.globalsaai.net/Registro351" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros702">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros702" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PedimentosAbiertos">
+      <soap:operation soapAction="https://www.globalsaai.net/PedimentosAbiertos" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RegistrosDetalleFactura">
+      <soap:operation soapAction="https://www.globalsaai.net/RegistrosDetalleFactura" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PedimentosAbiertosPagados">
+      <soap:operation soapAction="https://www.globalsaai.net/PedimentosAbiertosPagados" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros516">
+      <soap:operation soapAction="https://www.globalsaai.net/Registros516" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaClientes">
+      <soap:operation soapAction="https://www.globalsaai.net/SOP_ConsultaClientes" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaClientesProveedores">
+      <soap:operation soapAction="https://www.globalsaai.net/SOP_ConsultaClientesProveedores" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaReferenciaPedimento">
+      <soap:operation soapAction="https://www.globalsaai.net/SOP_ConsultaReferenciaPedimento" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaNumeroParteClasificado">
+      <soap:operation soapAction="https://www.globalsaai.net/SOP_ConsultaNumeroParteClasificado" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaTipoDeCambio">
+      <soap:operation soapAction="https://www.globalsaai.net/SOP_ConsultaTipoDeCambio" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaNumeroPartePendienteClasificar">
+      <soap:operation soapAction="https://www.globalsaai.net/SOP_ConsultaNumeroPartePendienteClasificar" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaFacturasGuias">
+      <soap:operation soapAction="https://www.globalsaai.net/SOP_ConsultaFacturasGuias" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaRemesas">
+      <soap:operation soapAction="https://www.globalsaai.net/SOP_ConsultaRemesas" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaEquivalenciaMoneda">
+      <soap:operation soapAction="https://www.globalsaai.net/SOP_ConsultaEquivalenciaMoneda" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaEDocument">
+      <soap:operation soapAction="https://www.globalsaai.net/SOP_ConsultaEDocument" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaFacturasGuiasExiste">
+      <soap:operation soapAction="https://www.globalsaai.net/SOP_ConsultaFacturasGuiasExiste" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaFacturas_bam">
+      <soap:operation soapAction="https://www.globalsaai.net/SOP_ConsultaFacturas_bam" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ActualizaFacturasPedimento">
+      <soap:operation soapAction="https://www.globalsaai.net/SOP_ActualizaFacturasPedimento" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaProveedoresLogistico">
+      <soap:operation soapAction="https://www.globalsaai.net/SOP_ConsultaProveedoresLogistico" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="GlobalSAAIWEB_RegistrosSAAIM3Soap12" type="tns:GlobalSAAIWEB_RegistrosSAAIM3Soap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="Registros501">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros501" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros506">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros506" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros507">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros507" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros510">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros510" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros551">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros551" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros552">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros552" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros503">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros503" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros504">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros504" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros505">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros505" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros511">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros511" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros701">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros701" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros502">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros502" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros501Pagados">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros501Pagados" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros900">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros900" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros556">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros556" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros557">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros557" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros554">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros554" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registro351">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registro351" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros702">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros702" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PedimentosAbiertos">
+      <soap12:operation soapAction="https://www.globalsaai.net/PedimentosAbiertos" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RegistrosDetalleFactura">
+      <soap12:operation soapAction="https://www.globalsaai.net/RegistrosDetalleFactura" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PedimentosAbiertosPagados">
+      <soap12:operation soapAction="https://www.globalsaai.net/PedimentosAbiertosPagados" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Registros516">
+      <soap12:operation soapAction="https://www.globalsaai.net/Registros516" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaClientes">
+      <soap12:operation soapAction="https://www.globalsaai.net/SOP_ConsultaClientes" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaClientesProveedores">
+      <soap12:operation soapAction="https://www.globalsaai.net/SOP_ConsultaClientesProveedores" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaReferenciaPedimento">
+      <soap12:operation soapAction="https://www.globalsaai.net/SOP_ConsultaReferenciaPedimento" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaNumeroParteClasificado">
+      <soap12:operation soapAction="https://www.globalsaai.net/SOP_ConsultaNumeroParteClasificado" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaTipoDeCambio">
+      <soap12:operation soapAction="https://www.globalsaai.net/SOP_ConsultaTipoDeCambio" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaNumeroPartePendienteClasificar">
+      <soap12:operation soapAction="https://www.globalsaai.net/SOP_ConsultaNumeroPartePendienteClasificar" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaFacturasGuias">
+      <soap12:operation soapAction="https://www.globalsaai.net/SOP_ConsultaFacturasGuias" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaRemesas">
+      <soap12:operation soapAction="https://www.globalsaai.net/SOP_ConsultaRemesas" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaEquivalenciaMoneda">
+      <soap12:operation soapAction="https://www.globalsaai.net/SOP_ConsultaEquivalenciaMoneda" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaEDocument">
+      <soap12:operation soapAction="https://www.globalsaai.net/SOP_ConsultaEDocument" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaFacturasGuiasExiste">
+      <soap12:operation soapAction="https://www.globalsaai.net/SOP_ConsultaFacturasGuiasExiste" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaFacturas_bam">
+      <soap12:operation soapAction="https://www.globalsaai.net/SOP_ConsultaFacturas_bam" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ActualizaFacturasPedimento">
+      <soap12:operation soapAction="https://www.globalsaai.net/SOP_ActualizaFacturasPedimento" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SOP_ConsultaProveedoresLogistico">
+      <soap12:operation soapAction="https://www.globalsaai.net/SOP_ConsultaProveedoresLogistico" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="GlobalSAAIWEB_RegistrosSAAIM3">
+    <wsdl:port name="GlobalSAAIWEB_RegistrosSAAIM3Soap" binding="tns:GlobalSAAIWEB_RegistrosSAAIM3Soap">
+      <soap:address location="https://www.globalsaai.net/WS_GlobalSAAIM3/GlobalSAAIWEB_RegistrosSAAIM3.asmx" />
+    </wsdl:port>
+    <wsdl:port name="GlobalSAAIWEB_RegistrosSAAIM3Soap12" binding="tns:GlobalSAAIWEB_RegistrosSAAIM3Soap12">
+      <soap12:address location="https://www.globalsaai.net/WS_GlobalSAAIM3/GlobalSAAIWEB_RegistrosSAAIM3.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

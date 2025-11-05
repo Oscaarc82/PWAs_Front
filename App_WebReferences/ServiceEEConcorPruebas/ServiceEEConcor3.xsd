@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://tempuri.org/" elementFormDefault="qualified" targetNamespace="http://tempuri.org/" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="https://concor.nadglobal.com/ExpedienteElectronicoWCFTest/ServiceEEConcor.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/WcfServiceEEConcor" />
+  <xs:import schemaLocation="https://concor.nadglobal.com/ExpedienteElectronicoWCFTest/ServiceEEConcor.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/CapaComunEE" />
+  <xs:element name="ObtenerTiposEtiquetas">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ObtenerTiposEtiquetasResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/WcfServiceEEConcor" minOccurs="0" name="ObtenerTiposEtiquetasResult" nillable="true" type="q1:ResponseCatalogosEtiquetas" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CargarDocumento">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/CapaComunEE" minOccurs="0" name="_DatosArchivo" nillable="true" type="q2:CCargarDocumento" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CargarDocumentoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/WcfServiceEEConcor" minOccurs="0" name="CargarDocumentoResult" nillable="true" type="q3:ResponseCargarDocumento" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

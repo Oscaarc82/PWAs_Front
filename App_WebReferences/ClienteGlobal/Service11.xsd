@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://tempuri.org/" elementFormDefault="qualified" targetNamespace="http://tempuri.org/" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="https://www.nadglobalapps.net/WSNLV2/Service1.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/Capa_Comun" />
+  <xs:import schemaLocation="https://www.nadglobalapps.net/WSNLV2/Service1.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/WSNLA" />
+  <xs:element name="altareferencia">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/Capa_Comun" minOccurs="0" name="referencia" nillable="true" type="q1:CReferencia" />
+        <xs:element minOccurs="0" name="usuario" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="contraseña" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="altareferenciaResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/WSNLA" minOccurs="0" name="altareferenciaResult" nillable="true" type="q2:Referencia" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="catalogoclientes">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="rfc" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="nombre" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="usuario" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="contraseña" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="catalogoclientesResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/WSNLA" minOccurs="0" name="catalogoclientesResult" nillable="true" type="q3:CCliente" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="altabl">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q4="http://schemas.datacontract.org/2004/07/Capa_Comun" minOccurs="0" name="bl" nillable="true" type="q4:CBL" />
+        <xs:element minOccurs="0" name="usuario" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="contraseña" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="altablResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q5="http://schemas.datacontract.org/2004/07/WSNLA" minOccurs="0" name="altablResult" nillable="true" type="q5:CBL" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="catalogoclienteContable">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="rfc" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="nombre" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="idaduana" type="xs:int" />
+        <xs:element minOccurs="0" name="usuario" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="contraseña" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="catalogoclienteContableResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q6="http://schemas.datacontract.org/2004/07/WSNLA" minOccurs="0" name="catalogoclienteContableResult" nillable="true" type="q6:CCliente" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="catalogoAduanas">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="nombre" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="usuario" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="password" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="catalogoAduanasResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q7="http://schemas.datacontract.org/2004/07/WSNLA" minOccurs="0" name="catalogoAduanasResult" nillable="true" type="q7:CAduana" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AltaClienteContable">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="clave" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="rfc" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="idaduana" type="xs:int" />
+        <xs:element minOccurs="0" name="nombre" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="planta" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CLAVENG" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="usuario" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="contraseña" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="usoCFDI" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AltaClienteContableResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q8="http://schemas.datacontract.org/2004/07/WSNLA" minOccurs="0" name="AltaClienteContableResult" nillable="true" type="q8:CClienteSecundario" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AltaClienteContable2">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="clave" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="rfc" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="idaduana" type="xs:int" />
+        <xs:element minOccurs="0" name="nombre" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="planta" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CLAVENG" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="curp" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="calle" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="num_ext" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="num_int" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="cp" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="colonia" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="ciudad" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pais" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="ent_fed" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="usuario" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="contraseña" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="usoCFDI" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="RFCNADSI" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AltaClienteContable2Response">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q9="http://schemas.datacontract.org/2004/07/WSNLA" minOccurs="0" name="AltaClienteContable2Result" nillable="true" type="q9:CClienteSecundario" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ReporteGuiaDespachada">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Referencia" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="GuiaM" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="GuiaH" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="FechaEntrada" type="xs:dateTime" />
+        <xs:element minOccurs="0" name="AduanaEntrada" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Recinto" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Causales" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="FechaModulacion" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="usuario" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="contraseña" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ReporteGuiaDespachadaResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q10="http://schemas.datacontract.org/2004/07/WSNLA" minOccurs="0" name="ReporteGuiaDespachadaResult" nillable="true" type="q10:CBL" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="EliminaGuiaDespachada">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GuiaM" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="GuiaH" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="usuario" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="contraseña" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="EliminaGuiaDespachadaResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q11="http://schemas.datacontract.org/2004/07/WSNLA" minOccurs="0" name="EliminaGuiaDespachadaResult" nillable="true" type="q11:CBL" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

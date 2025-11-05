@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/Capa_Comun" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/Capa_Comun" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="CReferencia">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CveNatConta" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CvePedimento" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Destino" type="xs:int" />
+      <xs:element minOccurs="0" name="EjecutivoMaritimo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Embarque" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EnvioContabilidad" type="xs:boolean" />
+      <xs:element minOccurs="0" name="FechDocumentacion" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IDMandatario" type="xs:int" />
+      <xs:element minOccurs="0" name="IdForwarder" type="xs:int" />
+      <xs:element minOccurs="0" name="IdNaviera" type="xs:int" />
+      <xs:element minOccurs="0" name="IdRecinto" type="xs:int" />
+      <xs:element minOccurs="0" name="IdTipoAuto" type="xs:int" />
+      <xs:element minOccurs="0" name="Instrucciones" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NombreMandatario" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReferenciaConsolidada" type="xs:int" />
+      <xs:element minOccurs="0" name="aduanaDespacho" type="xs:int" />
+      <xs:element minOccurs="0" name="aduanaSalida" type="xs:int" />
+      <xs:element minOccurs="0" name="ano" type="xs:int" />
+      <xs:element minOccurs="0" name="año" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="cambioletra" type="xs:boolean" />
+      <xs:element minOccurs="0" name="cantidadTotal" type="xs:int" />
+      <xs:element minOccurs="0" name="cliente" type="xs:int" />
+      <xs:element minOccurs="0" name="clienteconta" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="cve" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="descripcion" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="dias" type="xs:int" />
+      <xs:element minOccurs="0" name="dtod" type="xs:boolean" />
+      <xs:element minOccurs="0" name="ejecutivo" type="xs:int" />
+      <xs:element minOccurs="0" name="envioglobal" type="xs:boolean" />
+      <xs:element minOccurs="0" name="expediente" type="xs:int" />
+      <xs:element minOccurs="0" name="fechaalta" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="guiah" type="xs:int" />
+      <xs:element minOccurs="0" name="guiam" type="xs:int" />
+      <xs:element minOccurs="0" name="idaduana" type="xs:int" />
+      <xs:element minOccurs="0" name="idreferencia" type="xs:int" />
+      <xs:element minOccurs="0" name="marcar" type="xs:int" />
+      <xs:element minOccurs="0" name="modulacion" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="nombrecliente" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="nombreconta" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="observaciones" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="pago" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="papeles" type="xs:int" />
+      <xs:element minOccurs="0" name="patente" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="pedimento" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="pesoTotal" type="xs:double" />
+      <xs:element minOccurs="0" name="previo" type="xs:int" />
+      <xs:element minOccurs="0" name="referencia" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="referencia2" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="referenciaNew" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="regimen" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="respuesta" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="tipo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="tipoMaterial" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="tipoMercancia" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="tiporef" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="usuario" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="CReferencia" nillable="true" type="tns:CReferencia" />
+  <xs:complexType name="ArrayOfCClientes">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="CClientes" nillable="true" type="tns:CClientes" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfCClientes" nillable="true" type="tns:ArrayOfCClientes" />
+  <xs:complexType name="CClientes">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CP" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CURP" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Calle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Ciudad" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Colonia" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CveCliente" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Email" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Entidad" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Nombre" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NumeroExterior" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NumeroInterior" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Pais" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Poblacion" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RFC" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Telefono" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="idcliente" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="CClientes" nillable="true" type="tns:CClientes" />
+  <xs:complexType name="CBL">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BL" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CveConta" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Diagonal" type="xs:int" />
+      <xs:element minOccurs="0" name="Modulacion" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="blh" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="blm" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="cantidad" type="xs:int" />
+      <xs:element minOccurs="0" name="cantidadtotal" type="xs:double" />
+      <xs:element minOccurs="0" name="destino" type="xs:int" />
+      <xs:element minOccurs="0" name="dtod" type="xs:boolean" />
+      <xs:element minOccurs="0" name="factura" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="fecha" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="fecharevalidacion" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="guia" type="xs:boolean" />
+      <xs:element minOccurs="0" name="idBL" type="xs:int" />
+      <xs:element minOccurs="0" name="idaerolinea" type="xs:int" />
+      <xs:element minOccurs="0" name="idblh" type="xs:int" />
+      <xs:element minOccurs="0" name="idblm" type="xs:int" />
+      <xs:element minOccurs="0" name="idbultos" type="xs:int" />
+      <xs:element minOccurs="0" name="idcausal" type="xs:int" />
+      <xs:element minOccurs="0" name="idprealerta" type="xs:int" />
+      <xs:element minOccurs="0" name="idprioridad" type="xs:int" />
+      <xs:element minOccurs="0" name="idreferencia" type="xs:int" />
+      <xs:element minOccurs="0" name="matricula" type="xs:boolean" />
+      <xs:element minOccurs="0" name="np" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="peso" type="xs:double" />
+      <xs:element minOccurs="0" name="pesototal" type="xs:double" />
+      <xs:element minOccurs="0" name="recinto" type="xs:int" />
+      <xs:element minOccurs="0" name="remesa" type="xs:int" />
+      <xs:element minOccurs="0" name="semaforo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="subblh" type="xs:boolean" />
+      <xs:element minOccurs="0" name="subblm" type="xs:boolean" />
+      <xs:element minOccurs="0" name="subbulto" type="xs:boolean" />
+      <xs:element minOccurs="0" name="subdiviciones" type="xs:int" />
+      <xs:element minOccurs="0" name="subpeso" type="xs:boolean" />
+      <xs:element minOccurs="0" name="tipoprev" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="CBL" nillable="true" type="tns:CBL" />
+  <xs:complexType name="ArrayOfCAduanas">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="CAduanas" nillable="true" type="tns:CAduanas" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfCAduanas" nillable="true" type="tns:ArrayOfCAduanas" />
+  <xs:complexType name="CAduanas">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="idaduana" type="xs:int" />
+      <xs:element minOccurs="0" name="nombre" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="CAduanas" nillable="true" type="tns:CAduanas" />
+</xs:schema>

@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tns="http://conta.nadglobal.com/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://conta.nadglobal.com/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://conta.nadglobal.com/">
+      <xsd:import namespace="http://schemas.xmlsoap.org/soap/encoding/" />
+      <xsd:import namespace="http://schemas.xmlsoap.org/wsdl/" />
+      <xsd:complexType name="Referencia_O">
+        <xsd:all>
+          <xsd:element name="Referencia" type="xsd:string" />
+          <xsd:element name="EstatusReferencia" type="xsd:string" />
+          <xsd:element name="Factura" type="xsd:string" />
+          <xsd:element name="EstatusFactura" type="xsd:string" />
+          <xsd:element name="FechaFactura" type="xsd:string" />
+          <xsd:element name="MontoTotal" type="xsd:string" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="ArrRef_O">
+        <xsd:complexContent mixed="false">
+          <xsd:restriction base="SOAP-ENC:Array">
+            <xsd:attribute wsdl:arrayType="tns:Referencia_O[]" ref="SOAP-ENC:arrayType" />
+          </xsd:restriction>
+        </xsd:complexContent>
+      </xsd:complexType>
+      <xsd:complexType name="Referencia_I">
+        <xsd:all>
+          <xsd:element name="Referencia" type="xsd:string" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="ArrRef_I">
+        <xsd:complexContent mixed="false">
+          <xsd:restriction base="SOAP-ENC:Array">
+            <xsd:attribute wsdl:arrayType="tns:Referencia_I[]" ref="SOAP-ENC:arrayType" />
+          </xsd:restriction>
+        </xsd:complexContent>
+      </xsd:complexType>
+      <xsd:complexType name="Filtros_I">
+        <xsd:all>
+          <xsd:element name="Fecha_Inicial" type="xsd:string" />
+          <xsd:element name="Fecha_Final" type="xsd:string" />
+          <xsd:element name="Oficina" type="xsd:int" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="Remesa_O">
+        <xsd:all>
+          <xsd:element name="Remesa" type="xsd:string" />
+          <xsd:element name="Cliente" type="xsd:string" />
+          <xsd:element name="FechaHora" type="xsd:string" />
+          <xsd:element name="NumGuia" type="xsd:string" />
+          <xsd:element name="Facturas" type="xsd:string" />
+          <xsd:element name="UsuarioGenero" type="xsd:string" />
+          <xsd:element name="ContactoCliente" type="xsd:string" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="ArrRem_O">
+        <xsd:complexContent mixed="false">
+          <xsd:restriction base="SOAP-ENC:Array">
+            <xsd:attribute wsdl:arrayType="tns:Remesa_O[]" ref="SOAP-ENC:arrayType" />
+          </xsd:restriction>
+        </xsd:complexContent>
+      </xsd:complexType>
+      <xsd:complexType name="Remesa_I">
+        <xsd:all>
+          <xsd:element name="Remesa" type="xsd:integer" />
+          <xsd:element name="Fecha_Inicial" type="xsd:string" />
+          <xsd:element name="Fecha_Final" type="xsd:string" />
+          <xsd:element name="Referencia" type="xsd:string" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="EstadoCuenta_O">
+        <xsd:all>
+          <xsd:element name="Cliente" type="xsd:string" />
+          <xsd:element name="Moneda" type="xsd:string" />
+          <xsd:element name="Fecha" type="xsd:string" />
+          <xsd:element name="Tipo" type="xsd:string" />
+          <xsd:element name="Documento" type="xsd:string" />
+          <xsd:element name="Referencia" type="xsd:string" />
+          <xsd:element name="Regimen" type="xsd:string" />
+          <xsd:element name="Material" type="xsd:string" />
+          <xsd:element name="Vencimiento" type="xsd:string" />
+          <xsd:element name="SaldoMovimiento" type="xsd:float" />
+          <xsd:element name="NoVencido" type="xsd:float" />
+          <xsd:element name="Ant1_30" type="xsd:float" />
+          <xsd:element name="Ant31_60" type="xsd:float" />
+          <xsd:element name="Ant61_90" type="xsd:float" />
+          <xsd:element name="Ant91_120" type="xsd:float" />
+          <xsd:element name="Ant120" type="xsd:float" />
+          <xsd:element name="SaldoXAplicar" type="xsd:float" />
+          <xsd:element name="Observaciones" type="xsd:string" />
+          <xsd:element name="Remesa" type="xsd:string" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="SumasEC_O">
+        <xsd:all>
+          <xsd:element name="SaldoMovimiento" type="xsd:float" />
+          <xsd:element name="NoVencido" type="xsd:float" />
+          <xsd:element name="Ant1_30" type="xsd:float" />
+          <xsd:element name="Ant31_60" type="xsd:float" />
+          <xsd:element name="Ant61_90" type="xsd:float" />
+          <xsd:element name="Ant91_120" type="xsd:float" />
+          <xsd:element name="Ant120" type="xsd:float" />
+          <xsd:element name="PartidasXAplicar" type="xsd:float" />
+          <xsd:element name="Saldo" type="xsd:float" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="ArrEstadoCuenta_O">
+        <xsd:complexContent mixed="false">
+          <xsd:restriction base="SOAP-ENC:Array">
+            <xsd:attribute wsdl:arrayType="tns:EstadoCuenta_O[]" ref="SOAP-ENC:arrayType" />
+          </xsd:restriction>
+        </xsd:complexContent>
+      </xsd:complexType>
+      <xsd:complexType name="Estado_Cuenta">
+        <xsd:all>
+          <xsd:element name="Sumas" type="tns:SumasEC_O" />
+          <xsd:element name="EC" type="tns:ArrEstadoCuenta_O" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="EstadoCuenta_I">
+        <xsd:all>
+          <xsd:element name="Moneda" type="xsd:string" />
+          <xsd:element name="Cliente" type="xsd:string" />
+          <xsd:element name="Fecha" type="xsd:string" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="Factura_I">
+        <xsd:all>
+          <xsd:element name="Serie" type="xsd:string" />
+          <xsd:element name="Folio" type="xsd:string" />
+          <xsd:element name="Referencia" type="xsd:string" />
+          <xsd:element name="Tipo" type="xsd:integer" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="Factura_O">
+        <xsd:all>
+          <xsd:element name="Factura" type="xsd:string" />
+          <xsd:element name="XML" type="xsd:string" />
+          <xsd:element name="PDF" type="xsd:string" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="DetallePP_DEV">
+        <xsd:all>
+          <xsd:element name="Documento" type="xsd:string" />
+          <xsd:element name="Importe" type="xsd:float" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="ArrDetallePP_DEV">
+        <xsd:complexContent mixed="false">
+          <xsd:restriction base="SOAP-ENC:Array">
+            <xsd:attribute wsdl:arrayType="tns:DetallePP_DEV[]" ref="SOAP-ENC:arrayType" />
+          </xsd:restriction>
+        </xsd:complexContent>
+      </xsd:complexType>
+      <xsd:complexType name="DetallePCC">
+        <xsd:all>
+          <xsd:element name="Referencia" type="xsd:string" />
+          <xsd:element name="Servicio" type="xsd:string" />
+          <xsd:element name="Cuenta" type="xsd:string" />
+          <xsd:element name="IVA" type="xsd:float" />
+          <xsd:element name="RET" type="xsd:float" />
+          <xsd:element name="Moneda" type="xsd:string" />
+          <xsd:element name="Importe" type="xsd:float" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="ArrDetallePCC">
+        <xsd:complexContent mixed="false">
+          <xsd:restriction base="SOAP-ENC:Array">
+            <xsd:attribute wsdl:arrayType="tns:DetallePCC[]" ref="SOAP-ENC:arrayType" />
+          </xsd:restriction>
+        </xsd:complexContent>
+      </xsd:complexType>
+      <xsd:complexType name="DetalleCNP">
+        <xsd:all>
+          <xsd:element name="Cuenta" type="xsd:string" />
+          <xsd:element name="Descripcion" type="xsd:string" />
+          <xsd:element name="Cargo" type="xsd:float" />
+          <xsd:element name="Abono" type="xsd:float" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="ArrDetalleCNP">
+        <xsd:complexContent mixed="false">
+          <xsd:restriction base="SOAP-ENC:Array">
+            <xsd:attribute wsdl:arrayType="tns:DetalleCNP[]" ref="SOAP-ENC:arrayType" />
+          </xsd:restriction>
+        </xsd:complexContent>
+      </xsd:complexType>
+      <xsd:complexType name="DetalleFacturas">
+        <xsd:all>
+          <xsd:element name="Proveedor" type="xsd:string" />
+          <xsd:element name="Factura" type="xsd:string" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="ArrDetalleFacturas">
+        <xsd:complexContent mixed="false">
+          <xsd:restriction base="SOAP-ENC:Array">
+            <xsd:attribute wsdl:arrayType="tns:DetalleFacturas[]" ref="SOAP-ENC:arrayType" />
+          </xsd:restriction>
+        </xsd:complexContent>
+      </xsd:complexType>
+      <xsd:complexType name="DetallePedimentos">
+        <xsd:all>
+          <xsd:element name="Pedimento" type="xsd:string" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="ArrDetallePedimentos">
+        <xsd:complexContent mixed="false">
+          <xsd:restriction base="SOAP-ENC:Array">
+            <xsd:attribute wsdl:arrayType="tns:DetallePedimentos[]" ref="SOAP-ENC:arrayType" />
+          </xsd:restriction>
+        </xsd:complexContent>
+      </xsd:complexType>
+      <xsd:complexType name="DetalleTarifa">
+        <xsd:all>
+          <xsd:element name="Tipo" type="xsd:integer" />
+          <xsd:element name="Cantidad" type="xsd:integer" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="ArrDetalleTarifa">
+        <xsd:complexContent mixed="false">
+          <xsd:restriction base="SOAP-ENC:Array">
+            <xsd:attribute wsdl:arrayType="tns:DetalleTarifa[]" ref="SOAP-ENC:arrayType" />
+          </xsd:restriction>
+        </xsd:complexContent>
+      </xsd:complexType>
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="estatusReferenciaRequest">
+    <wsdl:part name="instancia" type="xsd:string" />
+    <wsdl:part name="Referencia_I" type="tns:ArrRef_I" />
+    <wsdl:part name="Filtros" type="tns:Filtros_I" />
+  </wsdl:message>
+  <wsdl:message name="estatusReferenciaResponse">
+    <wsdl:part name="Referencias" type="tns:ArrRef_O" />
+  </wsdl:message>
+  <wsdl:message name="ConsultaRemesaRequest">
+    <wsdl:part name="instancia" type="xsd:string" />
+    <wsdl:part name="Remesa_I" type="tns:Remesa_I" />
+  </wsdl:message>
+  <wsdl:message name="ConsultaRemesaResponse">
+    <wsdl:part name="Remesas" type="tns:ArrRem_O" />
+  </wsdl:message>
+  <wsdl:message name="ConsultaEstadoCuentaRequest">
+    <wsdl:part name="instancia" type="xsd:string" />
+    <wsdl:part name="EstadoCuenta_I" type="tns:EstadoCuenta_I" />
+  </wsdl:message>
+  <wsdl:message name="ConsultaEstadoCuentaResponse">
+    <wsdl:part name="EstadoCuenta" type="tns:Estado_Cuenta" />
+  </wsdl:message>
+  <wsdl:message name="Get_FacturaRequest">
+    <wsdl:part name="instancia" type="xsd:string" />
+    <wsdl:part name="Factura_I" type="tns:Factura_I" />
+  </wsdl:message>
+  <wsdl:message name="Get_FacturaResponse">
+    <wsdl:part name="Factura" type="tns:Factura_O" />
+  </wsdl:message>
+  <wsdl:message name="PolizaEgresoRequest">
+    <wsdl:part name="instancia" type="xsd:string" />
+    <wsdl:part name="tipoCheque" type="xsd:string" />
+    <wsdl:part name="cuentaBanco" type="xsd:string" />
+    <wsdl:part name="fecha" type="xsd:string" />
+    <wsdl:part name="formaPago" type="xsd:string" />
+    <wsdl:part name="importe" type="xsd:float" />
+    <wsdl:part name="claveMoneda" type="xsd:string" />
+    <wsdl:part name="tipoCambio" type="xsd:float" />
+    <wsdl:part name="comentarios" type="xsd:string" />
+    <wsdl:part name="numeroCheque" type="xsd:integer" />
+    <wsdl:part name="beneficiario" type="xsd:string" />
+    <wsdl:part name="DetallePP_DEV" type="tns:ArrDetallePP_DEV" />
+    <wsdl:part name="DetallePCC" type="tns:ArrDetallePCC" />
+    <wsdl:part name="DetalleCNP" type="tns:ArrDetalleCNP" />
+    <wsdl:part name="Cliente" type="xsd:string" />
+  </wsdl:message>
+  <wsdl:message name="PolizaEgresoResponse">
+    <wsdl:part name="numeroPoliza" type="xsd:string" />
+  </wsdl:message>
+  <wsdl:message name="AddUpdateReferenciaRequest">
+    <wsdl:part name="instancia" type="xsd:string" />
+    <wsdl:part name="referencia" type="xsd:string" />
+    <wsdl:part name="valorAduana" type="xsd:double" />
+    <wsdl:part name="regimen" type="xsd:string" />
+    <wsdl:part name="claveCliente" type="xsd:string" />
+    <wsdl:part name="aduana" type="xsd:string" />
+    <wsdl:part name="tipoMaterial" type="xsd:string" />
+    <wsdl:part name="fechaAlta" type="xsd:string" />
+    <wsdl:part name="fechaImpuestos" type="xsd:string" />
+    <wsdl:part name="impuestosPagados" type="xsd:double" />
+    <wsdl:part name="impuestosAfianzados" type="xsd:double" />
+    <wsdl:part name="partidaPresupuestal" type="xsd:double" />
+    <wsdl:part name="gastosDirectoCliente" type="xsd:double" />
+    <wsdl:part name="bultos" type="xsd:double" />
+    <wsdl:part name="fechaArribo" type="xsd:string" />
+    <wsdl:part name="numeroEmbarqueHouse" type="xsd:string" />
+    <wsdl:part name="conocimientoEmbarqueMaster" type="xsd:string" />
+    <wsdl:part name="barco" type="xsd:string" />
+    <wsdl:part name="numeroViaje" type="xsd:string" />
+    <wsdl:part name="transportista" type="xsd:string" />
+    <wsdl:part name="talonAdjunto" type="xsd:string" />
+    <wsdl:part name="pesoBruto" type="xsd:double" />
+    <wsdl:part name="pesoNeto" type="xsd:double" />
+    <wsdl:part name="volumen" type="xsd:string" />
+    <wsdl:part name="descripcionMercancia" type="xsd:string" />
+    <wsdl:part name="claseMercancia" type="xsd:string" />
+    <wsdl:part name="marcaMercancia" type="xsd:string" />
+    <wsdl:part name="oficina" type="xsd:string" />
+    <wsdl:part name="observaciones" type="xsd:string" />
+    <wsdl:part name="CausasPendienteFacturacion" type="xsd:string" />
+    <wsdl:part name="DetalleTarifa" type="tns:ArrDetalleTarifa" />
+    <wsdl:part name="DetalleFacturas" type="tns:ArrDetalleFacturas" />
+    <wsdl:part name="DetallePedimentos" type="tns:ArrDetallePedimentos" />
+    <wsdl:part name="fechaImportacion" type="xsd:string" />
+    <wsdl:part name="planta" type="xsd:string" />
+  </wsdl:message>
+  <wsdl:message name="AddUpdateReferenciaResponse">
+    <wsdl:part name="transaccion" type="xsd:string" />
+  </wsdl:message>
+  <wsdl:portType name="NAD ContabilidadPortType">
+    <wsdl:operation name="estatusReferencia">
+      <documentation>Obtiene el estatus de una referencia</documentation>
+      <wsdl:input message="tns:estatusReferenciaRequest" />
+      <wsdl:output message="tns:estatusReferenciaResponse" />
+    </wsdl:operation>
+    <wsdl:operation name="ConsultaRemesa">
+      <documentation>Obtiene la(s) Remesa(s) dentro del Rango de Fechas</documentation>
+      <wsdl:input message="tns:ConsultaRemesaRequest" />
+      <wsdl:output message="tns:ConsultaRemesaResponse" />
+    </wsdl:operation>
+    <wsdl:operation name="ConsultaEstadoCuenta">
+      <documentation>Obtiene El estado de cuenta dentro del Rango de Fechas</documentation>
+      <wsdl:input message="tns:ConsultaEstadoCuentaRequest" />
+      <wsdl:output message="tns:ConsultaEstadoCuentaResponse" />
+    </wsdl:operation>
+    <wsdl:operation name="Get_Factura">
+      <documentation>Obtiene el XML y/o PDF de la factura solicitada</documentation>
+      <wsdl:input message="tns:Get_FacturaRequest" />
+      <wsdl:output message="tns:Get_FacturaResponse" />
+    </wsdl:operation>
+    <wsdl:operation name="PolizaEgreso">
+      <documentation>Obtiene Número Poliza + Numero de Documento apartir de la generación de un cheque.</documentation>
+      <wsdl:input message="tns:PolizaEgresoRequest" />
+      <wsdl:output message="tns:PolizaEgresoResponse" />
+    </wsdl:operation>
+    <wsdl:operation name="AddUpdateReferencia">
+      <documentation>Da de alta o actualiza información de una referencia en las instancias de NAD Contabilidad.</documentation>
+      <wsdl:input message="tns:AddUpdateReferenciaRequest" />
+      <wsdl:output message="tns:AddUpdateReferenciaResponse" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="NAD ContabilidadBinding" type="tns:NAD ContabilidadPortType">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" style="rpc" />
+    <wsdl:operation name="estatusReferencia">
+      <soap:operation soapAction="http://conta.nadglobal.com/#estatusReferencia" style="rpc" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="http://conta.nadglobal.com/" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="http://conta.nadglobal.com/" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ConsultaRemesa">
+      <soap:operation soapAction="http://conta.nadglobal.com/#ConsultaRemesa" style="rpc" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="http://conta.nadglobal.com/" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="http://conta.nadglobal.com/" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ConsultaEstadoCuenta">
+      <soap:operation soapAction="http://conta.nadglobal.com/#ConsultaEstadoCuenta" style="rpc" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="http://conta.nadglobal.com/" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="http://conta.nadglobal.com/" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Get_Factura">
+      <soap:operation soapAction="http://conta.nadglobal.com/#ConsultaRemesa" style="rpc" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="http://conta.nadglobal.com/" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="http://conta.nadglobal.com/" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PolizaEgreso">
+      <soap:operation soapAction="http://conta.nadglobal.com/#PolizaEgreso" style="rpc" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="http://conta.nadglobal.com/" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="http://conta.nadglobal.com/" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddUpdateReferencia">
+      <soap:operation soapAction="http://conta.nadglobal.com/#AddUpdateReferencia" style="rpc" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="http://conta.nadglobal.com/" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="http://conta.nadglobal.com/" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="NAD Contabilidad">
+    <wsdl:port name="NAD ContabilidadPort" binding="tns:NAD ContabilidadBinding">
+      <soap:address location="http://conta.nadglobal.com/webservice/server.php" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,182 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+CargaS3Amazon
+</name>
+</assembly>
+<members>
+<member name="T:CargaS3Amazon.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:CargaS3Amazon.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:CargaS3Amazon.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="T:CargaS3Amazon.S3_Eventos">
+ <summary>
+ DESARROLLADOR: JAMG V 1.0.0.5
+ ULTIMA ACTUALIZACION: 18/04/2022 Mod==> S3_EnviarArchivo: Se agrega como opcioal establecer tags para los archivo y se crea funcion ConsultaTagsNAD. 
+ ULTIMA ACTUALIZACION: 08/04/2020 Mod==> S3_ExisteObjeto se crea nueva sobrecarga para buscar el archivo en diferente bucket de trabajo
+ ULTIMA ACTUALIZACION: 30/03/2020 Add==> S3_MetadatosObject obtiene los metadatos de un archivo(objeto) con sus propiedades.
+ ULTIMA ACTUALIZACION: 30/03/2020 Add==> S3_ListadoObjetosDirectorio obtiene listado de archivos(objetos) con sus propiedades.
+ ULTIMA ACTUALIZACION: 10/03/2020 Mod==> S3_DescargarFileURLPresigner : se crea variable para poder visualizar directamente objeto del S3.
+ ULTIMA ACTUALIZACION: 14/01/2020 Add==> S3_CopiarObjetoS3  Mod==> S3_DescargarFileLocal, S3_ExisteObjeto
+ ULTIMA ACTUALIZACION: 01/08/2019
+ TRANSFERENCIA DE ARCHIVOS AL S3 DE AMAZON.
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:CargaS3Amazon.S3_Eventos.#ctor(System.String,System.String,System.String)">
+ <summary>
+ 
+ </summary>
+ <param name="BucketName">Nombre del Buket a utilizar en el S3</param>
+ <param name="AccessKeyID">LLave ó Usuario de acceso del bucket</param>
+ <param name="SecretAccessKey">Clave secreta del bucket</param>
+ <remarks></remarks>
+</member>
+<member name="M:CargaS3Amazon.S3_Eventos.S3_EnviarArchivo(System.String,System.String,System.String,System.Collections.Generic.List{CargaS3Amazon.S3_Eventos.TagsArchivo})">
+ <summary>
+ Carga un archivo especifico del equipo local espeficificando la ruta del S3 de amazon.
+ </summary>
+ <param name="_RutaArchivoLocal">Ruta del archivo local que se quiere cargar al S3</param>
+ <param name="_RutaDestinoBucketS3">Ruta relativa del bucket donde se almacenara el archivo, puede incluir carpetas y estas se crearan ejemplo: Dir1/Dir2/</param>
+ <param name="_NombreArchivo">Nombre especifico del archivo por si se requiere guardar fisicamente asi en el S3, Incluir extesion de archivo</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:CargaS3Amazon.S3_Eventos.S3_EnviarArchivo(System.IO.Stream,System.String,System.String,System.Collections.Generic.List{CargaS3Amazon.S3_Eventos.TagsArchivo})">
+ <summary>
+ Metodo que puede ocupar desde una aplicacion web
+ </summary>
+ <param name="_FileStream">Archivo convertido en stream</param>
+ <param name="_RutaDestinoBucketS3">Ruta relativa del bucket donde se almacenara el archivo, puede incluir carpetas y estas se crearan ejemplo: Dir1/Dir2/</param>
+ <param name="_NombreArchivo">Nombre especifico del archivo que se almacenara fisicamente en el S3</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:CargaS3Amazon.S3_Eventos.S3_DescargarFileLocal(System.String,System.String)">
+ <summary>
+ Descarga a una ruta loca el archivo especificado del S3
+ </summary>
+ <param name="_RutaFileS3">Direccion/Key del archivo ubicado en el S3</param>
+ <param name="_RutaCarpetaDescarga">Ruta destino donde se descargara el archivo, puede ser la ruta especifica o directorio,
+ ejemplo: 
+ Ruta especifica: C:\Directorio1\Directorio2\NombreArchivoDescarga.ext
+ Ruta directorio: C:\Directorio1\Directorio2\
+ </param>
+ <returns>regresa la ruta absoluta de donde se descargo el achivo</returns>
+</member>
+<member name="M:CargaS3Amazon.S3_Eventos.S3_DescargarFileURLPresigner(System.String,CargaS3Amazon.S3_Eventos.TipoExpiracion,System.Int32,System.String,System.Boolean)">
+ <summary>
+ Crear una URL para acceder al objeto directamente del S3 de amazon
+ </summary>
+ <param name="_PathObjectS3">Ruta relativa del objeto en el s3 para sellar la url</param>
+ <param name="_TipoExpiracion">Especifica el tipo de expiracion que tendra la url resultante [Predeterminado=5 segundos]</param>
+ <param name="_TiempoExpiracion">Especifica el tiempo en que sera valida la url para acceder a ella</param>
+ <param name="_NombreFileDescarga">Indica si se descargara con otro nombre el objeto, se debe especificar nombre con todo y extension, aplica solo cuando _DescargaDirecta es true</param>
+ <param name="_DescargaDirecta">True se descargara directamente el objeto del s3, false se puede visualizar el objeto directo del s3</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:CargaS3Amazon.S3_Eventos.S3_ExisteObjeto(System.String)">
+ <summary>
+ Metodo que verifica si existe el objeto a consultar en el s3, llamese objeto Directorio o Archivo
+ </summary>
+ <param name="_ObjkeyS3">objeto a consultar, cuando se desea verificar un folder de preferencia enviar al final diagonal invertida /</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:CargaS3Amazon.S3_Eventos.S3_ExisteObjeto(System.String,System.String)">
+ <summary>
+ Metodo que verifica si existe el objeto a consultar en diferente bucket de trabajo en el s3, llamese objeto Directorio o Archivo
+ </summary>
+ <param name="_ObjkeyS3">objeto a consultar, cuando se desea verificar un folder de preferencia enviar al final diagonal invertida /</param>
+ <param name="_BucketBusqueda">Especificar Bucket donde validara que exista el objeto</param>
+ <returns></returns>
+</member>
+<member name="M:CargaS3Amazon.S3_Eventos.S3_CopiarObjetoS3(System.String,System.String)">
+ <summary>
+ Copia un archivo en el mismo bucket de trabajo
+ </summary>
+ <param name="_KeyObjectOrigen">Ruta origen del archivo a copiar</param>
+ <param name="_KeyObjectDestino">Ruta destino del copiado de archivo, acepta ruta especifica o de directorio ejemplo:
+ Ruta especifica: DirectorioCopia1/DirectorioCopia2/NombreArchivoDestino.ext
+ Ruta directorio: DirectorioCopia1/DirectorioCopia2/
+ </param>
+ <returns></returns>
+</member>
+<member name="M:CargaS3Amazon.S3_Eventos.S3_CopiarObjetoS3(System.String,System.String,System.String)">
+ <summary>
+  Copia un archivo del bucket de trabajo a otro bucket destino
+ </summary>
+ <param name="_KeyObjectOrigen">Ruta origen del archivo a copiar</param>
+ <param name="_KeyObjectDestino">Ruta destino del copiado de archivo, acepta ruta especifica o de directorio ejemplo:
+ Ruta especifica: DirectorioCopia1/DirectorioCopia2/NombreArchivoDestino.ext
+ Ruta directorio: DirectorioCopia1/DirectorioCopia2/</param>
+ <param name="_BucketDestino">Bucket destino de copiado</param>
+ <returns></returns>
+</member>
+<member name="M:CargaS3Amazon.S3_Eventos.S3_ListadoObjetosDirectorio(System.String,System.Boolean)">
+ <summary>
+ Retorna una coleccion de objetos encontrados en la ruta dada
+ </summary>
+ <param name="_DirObjects">Ruta del directorio a buscar archivos</param>
+ <param name="_BuscarEnSubDirectorio">Buscar subdirectorios dentro de <paramref name="_DirObjects"/> </param>
+ <returns></returns>
+</member>
+<member name="M:CargaS3Amazon.S3_Eventos.S3_MetadatosObject(System.String)">
+ <summary>
+ Obtiene la informacion de metadatos por objeto
+ </summary>
+ <param name="_KeyObjectS3">Ruta del Objeto S3</param>
+ <returns>Clase del tipo MetadataObjectCustom, con los datos obtenidos del objeto </returns>
+ <remarks></remarks>
+</member>
+<member name="M:CargaS3Amazon.S3_Eventos.S3_EliminarObjeto(System.String)">
+ <summary>
+ Elimina de forma permanente un objeto del S3 del bucket inicializado
+ </summary>
+ <param name="_KeyObjectS3">Ruta del objeto en el S3 que se quiere eliminar</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="T:CargaS3Amazon.S3_Eventos.TipoExpiracion">
+ <summary>
+ Especifica el tipo de expiración para la función S3_DescargarFileURLPresigner 
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="T:CargaS3Amazon.S3_Eventos.MetadataObjectCustom">
+ <summary>
+ contienen la informacion de metadatos por objeto
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="T:CargaS3Amazon.S3_Eventos.CollectionPropertyObject">
+ <summary>
+ Coleccion de objetos del tipo PropertyObject
+ </summary>
+</member>
+<member name="T:CargaS3Amazon.S3_Eventos.PropertyObject">
+ <summary>
+ Propiedades de objetos del S3
+ </summary>
+</member>
+<member name="T:CargaS3Amazon.S3_Eventos.TagsArchivo">
+ <summary>
+ Etiquetado de Archivos para el S3
+ </summary>
+</member>
+</members>
+</doc>

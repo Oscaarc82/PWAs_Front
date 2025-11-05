@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="Service1" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsp:Policy wsu:Id="BasicHttpsBinding_IService1_policy">
+    <wsp:ExactlyOne>
+      <wsp:All>
+        <sp:TransportBinding xmlns:sp="http://schemas.xmlsoap.org/ws/2005/07/securitypolicy">
+          <wsp:Policy>
+            <sp:TransportToken>
+              <wsp:Policy>
+                <sp:HttpsToken RequireClientCertificate="false" />
+              </wsp:Policy>
+            </sp:TransportToken>
+            <sp:AlgorithmSuite>
+              <wsp:Policy>
+                <sp:Basic256 />
+              </wsp:Policy>
+            </sp:AlgorithmSuite>
+            <sp:Layout>
+              <wsp:Policy>
+                <sp:Strict />
+              </wsp:Policy>
+            </sp:Layout>
+          </wsp:Policy>
+        </sp:TransportBinding>
+      </wsp:All>
+    </wsp:ExactlyOne>
+  </wsp:Policy>
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="https://www.nadglobalapps.net/WSNLV2/Service1.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="https://www.nadglobalapps.net/WSNLV2/Service1.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="https://www.nadglobalapps.net/WSNLV2/Service1.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/Capa_Comun" />
+      <xsd:import schemaLocation="https://www.nadglobalapps.net/WSNLV2/Service1.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/WSNLA" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IService1_altareferencia_InputMessage">
+    <wsdl:part name="parameters" element="tns:altareferencia" />
+  </wsdl:message>
+  <wsdl:message name="IService1_altareferencia_OutputMessage">
+    <wsdl:part name="parameters" element="tns:altareferenciaResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_catalogoclientes_InputMessage">
+    <wsdl:part name="parameters" element="tns:catalogoclientes" />
+  </wsdl:message>
+  <wsdl:message name="IService1_catalogoclientes_OutputMessage">
+    <wsdl:part name="parameters" element="tns:catalogoclientesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_altabl_InputMessage">
+    <wsdl:part name="parameters" element="tns:altabl" />
+  </wsdl:message>
+  <wsdl:message name="IService1_altabl_OutputMessage">
+    <wsdl:part name="parameters" element="tns:altablResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_catalogoclienteContable_InputMessage">
+    <wsdl:part name="parameters" element="tns:catalogoclienteContable" />
+  </wsdl:message>
+  <wsdl:message name="IService1_catalogoclienteContable_OutputMessage">
+    <wsdl:part name="parameters" element="tns:catalogoclienteContableResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_catalogoAduanas_InputMessage">
+    <wsdl:part name="parameters" element="tns:catalogoAduanas" />
+  </wsdl:message>
+  <wsdl:message name="IService1_catalogoAduanas_OutputMessage">
+    <wsdl:part name="parameters" element="tns:catalogoAduanasResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AltaClienteContable_InputMessage">
+    <wsdl:part name="parameters" element="tns:AltaClienteContable" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AltaClienteContable_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AltaClienteContableResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AltaClienteContable2_InputMessage">
+    <wsdl:part name="parameters" element="tns:AltaClienteContable2" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AltaClienteContable2_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AltaClienteContable2Response" />
+  </wsdl:message>
+  <wsdl:message name="IService1_ReporteGuiaDespachada_InputMessage">
+    <wsdl:part name="parameters" element="tns:ReporteGuiaDespachada" />
+  </wsdl:message>
+  <wsdl:message name="IService1_ReporteGuiaDespachada_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ReporteGuiaDespachadaResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_EliminaGuiaDespachada_InputMessage">
+    <wsdl:part name="parameters" element="tns:EliminaGuiaDespachada" />
+  </wsdl:message>
+  <wsdl:message name="IService1_EliminaGuiaDespachada_OutputMessage">
+    <wsdl:part name="parameters" element="tns:EliminaGuiaDespachadaResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IService1">
+    <wsdl:operation name="altareferencia">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/altareferencia" message="tns:IService1_altareferencia_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/altareferenciaResponse" message="tns:IService1_altareferencia_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="catalogoclientes">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/catalogoclientes" message="tns:IService1_catalogoclientes_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/catalogoclientesResponse" message="tns:IService1_catalogoclientes_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="altabl">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/altabl" message="tns:IService1_altabl_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/altablResponse" message="tns:IService1_altabl_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="catalogoclienteContable">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/catalogoclienteContable" message="tns:IService1_catalogoclienteContable_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/catalogoclienteContableResponse" message="tns:IService1_catalogoclienteContable_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="catalogoAduanas">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/catalogoAduanas" message="tns:IService1_catalogoAduanas_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/catalogoAduanasResponse" message="tns:IService1_catalogoAduanas_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AltaClienteContable">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/AltaClienteContable" message="tns:IService1_AltaClienteContable_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/AltaClienteContableResponse" message="tns:IService1_AltaClienteContable_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AltaClienteContable2">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/AltaClienteContable2" message="tns:IService1_AltaClienteContable2_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/AltaClienteContable2Response" message="tns:IService1_AltaClienteContable2_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ReporteGuiaDespachada">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/ReporteGuiaDespachada" message="tns:IService1_ReporteGuiaDespachada_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/ReporteGuiaDespachadaResponse" message="tns:IService1_ReporteGuiaDespachada_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="EliminaGuiaDespachada">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/EliminaGuiaDespachada" message="tns:IService1_EliminaGuiaDespachada_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/EliminaGuiaDespachadaResponse" message="tns:IService1_EliminaGuiaDespachada_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IService1" type="tns:IService1">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="altareferencia">
+      <soap:operation soapAction="http://tempuri.org/IService1/altareferencia" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="catalogoclientes">
+      <soap:operation soapAction="http://tempuri.org/IService1/catalogoclientes" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="altabl">
+      <soap:operation soapAction="http://tempuri.org/IService1/altabl" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="catalogoclienteContable">
+      <soap:operation soapAction="http://tempuri.org/IService1/catalogoclienteContable" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="catalogoAduanas">
+      <soap:operation soapAction="http://tempuri.org/IService1/catalogoAduanas" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AltaClienteContable">
+      <soap:operation soapAction="http://tempuri.org/IService1/AltaClienteContable" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AltaClienteContable2">
+      <soap:operation soapAction="http://tempuri.org/IService1/AltaClienteContable2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ReporteGuiaDespachada">
+      <soap:operation soapAction="http://tempuri.org/IService1/ReporteGuiaDespachada" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EliminaGuiaDespachada">
+      <soap:operation soapAction="http://tempuri.org/IService1/EliminaGuiaDespachada" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="BasicHttpsBinding_IService1" type="tns:IService1">
+    <wsp:PolicyReference URI="#BasicHttpsBinding_IService1_policy" />
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="altareferencia">
+      <soap:operation soapAction="http://tempuri.org/IService1/altareferencia" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="catalogoclientes">
+      <soap:operation soapAction="http://tempuri.org/IService1/catalogoclientes" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="altabl">
+      <soap:operation soapAction="http://tempuri.org/IService1/altabl" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="catalogoclienteContable">
+      <soap:operation soapAction="http://tempuri.org/IService1/catalogoclienteContable" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="catalogoAduanas">
+      <soap:operation soapAction="http://tempuri.org/IService1/catalogoAduanas" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AltaClienteContable">
+      <soap:operation soapAction="http://tempuri.org/IService1/AltaClienteContable" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AltaClienteContable2">
+      <soap:operation soapAction="http://tempuri.org/IService1/AltaClienteContable2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ReporteGuiaDespachada">
+      <soap:operation soapAction="http://tempuri.org/IService1/ReporteGuiaDespachada" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EliminaGuiaDespachada">
+      <soap:operation soapAction="http://tempuri.org/IService1/EliminaGuiaDespachada" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="Service1">
+    <wsdl:port name="BasicHttpBinding_IService1" binding="tns:BasicHttpBinding_IService1">
+      <soap:address location="http://win-qf11f3vh60b/WSNLV2/Service1.svc" />
+    </wsdl:port>
+    <wsdl:port name="BasicHttpsBinding_IService1" binding="tns:BasicHttpsBinding_IService1">
+      <soap:address location="https://www.nadglobalapps.net/WSNLV2/Service1.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

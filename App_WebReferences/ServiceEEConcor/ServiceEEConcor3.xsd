@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/CapaComunEE" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/CapaComunEE" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="ArrayOfCCatalogoEtiquetas">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="CCatalogoEtiquetas" nillable="true" type="tns:CCatalogoEtiquetas" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfCCatalogoEtiquetas" nillable="true" type="tns:ArrayOfCCatalogoEtiquetas" />
+  <xs:complexType name="CCatalogoEtiquetas">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Descripcion" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IDEtiqueta" type="xs:int" />
+      <xs:element minOccurs="0" name="Vigente" type="xs:boolean" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="CCatalogoEtiquetas" nillable="true" type="tns:CCatalogoEtiquetas" />
+  <xs:complexType name="CCargarDocumento">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AnticipoFactura" type="xs:decimal" />
+      <xs:element minOccurs="0" name="Comentarios" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ContenidoArchivoBytes" nillable="true" type="xs:base64Binary" />
+      <xs:element minOccurs="0" name="CveAduanaDespacho" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Edocument" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Factura" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FechaFactura" nillable="true" type="xs:anyType" />
+      <xs:element minOccurs="0" name="FechaPago" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="IDEtiqueta" type="xs:int" />
+      <xs:element minOccurs="0" name="Moneda" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NombreArchivoDescarga" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NombreArchivoDescargaZip" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NombreDeArchivo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Password" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Patente" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Pedimento" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SaldoFactura" type="xs:decimal" />
+      <xs:element minOccurs="0" name="SummaryBilly" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TotalFactura" type="xs:decimal" />
+      <xs:element minOccurs="0" name="Usuario" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="CCargarDocumento" nillable="true" type="tns:CCargarDocumento" />
+</xs:schema>
